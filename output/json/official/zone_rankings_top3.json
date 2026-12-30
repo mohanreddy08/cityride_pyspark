@@ -1,0 +1,138 @@
+[
+  {
+    "pickup_borough": "Bronx",
+    "pickup_zone": "Co-Op City",
+    "trip_count": 20,
+    "rank": 1,
+    "dense_rank": 1,
+    "row_number": 1
+  },
+  {
+    "pickup_borough": "Bronx",
+    "pickup_zone": "East Concourse/Concourse Village",
+    "trip_count": 16,
+    "rank": 2,
+    "dense_rank": 2,
+    "row_number": 2
+  },
+  {
+    "pickup_borough": "Bronx",
+    "pickup_zone": "Melrose South",
+    "trip_count": 16,
+    "rank": 2,
+    "dense_rank": 2,
+    "row_number": 3
+  },
+  {
+    "pickup_borough": "Brooklyn",
+    "pickup_zone": "Fort Greene",
+    "trip_count": 69,
+    "rank": 1,
+    "dense_rank": 1,
+    "row_number": 1
+  },
+  {
+    "pickup_borough": "Brooklyn",
+    "pickup_zone": "East New York",
+    "trip_count": 59,
+    "rank": 2,
+    "dense_rank": 2,
+    "row_number": 2
+  },
+  {
+    "pickup_borough": "Brooklyn",
+    "pickup_zone": "Crown Heights North",
+    "trip_count": 52,
+    "rank": 3,
+    "dense_rank": 3,
+    "row_number": 3
+  },
+  {
+    "pickup_borough": "EWR",
+    "pickup_zone": "Newark Airport",
+    "trip_count": 5,
+    "rank": 1,
+    "dense_rank": 1,
+    "row_number": 1
+  },
+  {
+    "pickup_borough": "Manhattan",
+    "pickup_zone": "Upper East Side South",
+    "trip_count": 7375,
+    "rank": 1,
+    "dense_rank": 1,
+    "row_number": 1
+  },
+  {
+    "pickup_borough": "Manhattan",
+    "pickup_zone": "Midtown Center",
+    "trip_count": 7321,
+    "rank": 2,
+    "dense_rank": 2,
+    "row_number": 2
+  },
+  {
+    "pickup_borough": "Manhattan",
+    "pickup_zone": "Upper East Side North",
+    "trip_count": 6689,
+    "rank": 3,
+    "dense_rank": 3,
+    "row_number": 3
+  },
+  {
+    "pickup_borough": "N/A",
+    "pickup_zone": "Outside of NYC",
+    "trip_count": 30,
+    "rank": 1,
+    "dense_rank": 1,
+    "row_number": 1
+  },
+  {
+    "pickup_borough": "Queens",
+    "pickup_zone": "JFK Airport",
+    "trip_count": 6757,
+    "rank": 1,
+    "dense_rank": 1,
+    "row_number": 1
+  },
+  {
+    "pickup_borough": "Queens",
+    "pickup_zone": "LaGuardia Airport",
+    "trip_count": 4238,
+    "rank": 2,
+    "dense_rank": 2,
+    "row_number": 2
+  },
+  {
+    "pickup_borough": "Queens",
+    "pickup_zone": "East Elmhurst",
+    "trip_count": 480,
+    "rank": 3,
+    "dense_rank": 3,
+    "row_number": 3
+  },
+  {
+    "pickup_borough": "Staten Island",
+    "pickup_zone": "Arrochar/Fort Wadsworth",
+    "trip_count": 3,
+    "rank": 1,
+    "dense_rank": 1,
+    "row_number": 1
+  },
+  {
+    "pickup_borough": "Staten Island",
+    "pickup_zone": "South Beach/Dongan Hills",
+    "trip_count": 1,
+    "rank": 2,
+    "dense_rank": 2,
+    "row_number": 2
+  },
+  {
+    "pickup_borough": "Unknown",
+    "pickup_zone": "N/A",
+    "trip_count": 388,
+    "rank": 1,
+    "dense_rank": 1,
+    "row_number": 1
+  }
+]

@@ -1,0 +1,5 @@
+# Core PySpark dependency (matches proposed baseline)
+pyspark==4.3.0
+
+# Automated testing
+pytest==9.1.1

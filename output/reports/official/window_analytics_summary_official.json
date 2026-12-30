@@ -1,0 +1,111 @@
+{
+  "run_timestamp_utc": "2026-12-30T16:47:55.840335+00:00",
+  "source_mode": "official",
+  "demand_input": "data/curated/official/pickup_zone_demand",
+  "zone_rankings_output": "data/curated/official/zone_rankings",
+  "parquet_writer_used": "pyarrow_streaming_fallback",
+  "tie_handling_demo": [
+    {
+      "pickup_borough": "ExampleBorough",
+      "pickup_zone": "Zone Alpha",
+      "trip_count": 100,
+      "rank": 1,
+      "dense_rank": 1,
+      "row_number": 1
+    },
+    {
+      "pickup_borough": "ExampleBorough",
+      "pickup_zone": "Zone Beta",
+      "trip_count": 100,
+      "rank": 1,
+      "dense_rank": 1,
+      "row_number": 2
+    },
+    {
+      "pickup_borough": "ExampleBorough",
+      "pickup_zone": "Zone Gamma",
+      "trip_count": 80,
+      "rank": 3,
+      "dense_rank": 2,
+      "row_number": 3
+    },
+    {
+      "pickup_borough": "ExampleBorough",
+      "pickup_zone": "Zone Delta",
+      "trip_count": 50,
+      "rank": 4,
+      "dense_rank": 3,
+      "row_number": 4
+    }
+  ],
+  "total_zone_rows": 231,
+  "total_trip_count": 140642,
+  "borough_count": 8,
+  "borough_restart_checks": {
+    "Bronx": {
+      "zone_count": 38,
+      "min_rank": 1,
+      "min_dense_rank": 1,
+      "min_row_number": 1,
+      "max_row_number": 38,
+      "restarts_at_one": true
+    },
+    "Brooklyn": {
+      "zone_count": 60,
+      "min_rank": 1,
+      "min_dense_rank": 1,
+      "min_row_number": 1,
+      "max_row_number": 60,
+      "restarts_at_one": true
+    },
+    "EWR": {
+      "zone_count": 1,
+      "min_rank": 1,
+      "min_dense_rank": 1,
+      "min_row_number": 1,
+      "max_row_number": 1,
+      "restarts_at_one": true
+    },
+    "Manhattan": {
+      "zone_count": 65,
+      "min_rank": 1,
+      "min_dense_rank": 1,
+      "min_row_number": 1,
+      "max_row_number": 65,
+      "restarts_at_one": true
+    },
+    "N/A": {
+      "zone_count": 1,
+      "min_rank": 1,
+      "min_dense_rank": 1,
+      "min_row_number": 1,
+      "max_row_number": 1,
+      "restarts_at_one": true
+    },
+    "Queens": {
+      "zone_count": 63,
+      "min_rank": 1,
+      "min_dense_rank": 1,
+      "min_row_number": 1,
+      "max_row_number": 63,
+      "restarts_at_one": true
+    },
+    "Staten Island": {
+      "zone_count": 2,
+      "min_rank": 1,
+      "min_dense_rank": 1,
+      "min_row_number": 1,
+      "max_row_number": 2,
+      "restarts_at_one": true
+    },
+    "Unknown": {
+      "zone_count": 1,
+      "min_rank": 1,
+      "min_dense_rank": 1,
+      "min_row_number": 1,
+      "max_row_number": 1,
+      "restarts_at_one": true
+    }
+  },
+  "all_boroughs_restart_at_one": true
+}

@@ -1,0 +1,65 @@
+{
+  "run_timestamp_utc": "2026-12-30T16:47:55.840335+00:00",
+  "source_mode": "official",
+  "enriched_trips_input": "data/processed/official/enriched_trips",
+  "output_paths": {
+    "pickup_zone_demand": "data/curated/official/pickup_zone_demand",
+    "hourly_demand": "data/curated/official/hourly_demand",
+    "weekday_demand": "data/curated/official/weekday_demand",
+    "popular_routes": "data/curated/official/popular_routes",
+    "borough_metrics": "data/curated/official/borough_metrics",
+    "payment_type_summary": "data/curated/official/payment_type_summary"
+  },
+  "parquet_writers_used": {
+    "pickup_zone_demand": "pyarrow_streaming_fallback",
+    "hourly_demand": "pyarrow_streaming_fallback",
+    "weekday_demand": "pyarrow_streaming_fallback",
+    "popular_routes": "pyarrow_streaming_fallback",
+    "borough_metrics": "pyarrow_streaming_fallback",
+    "payment_type_summary": "pyarrow_streaming_fallback"
+  },
+  "accepted_trip_rows": 140642,
+  "omitted_borough_metrics": [],
+  "payment_type_pct_sum": 100.0,
+  "payment_type_pct_check_passed": true,
+  "payment_type_label_note": "Official NYC TLC mapping applied; confirm against the matching monthly TLC data dictionary.",
+  "reconciliation": {
+    "pickup_zone_demand": {
+      "summary_rows": 231,
+      "sum_trip_count": 140642,
+      "expected_trip_count": 140642,
+      "matches_accepted_trips": true
+    },
+    "hourly_demand": {
+      "summary_rows": 24,
+      "sum_trip_count": 140642,
+      "expected_trip_count": 140642,
+      "matches_accepted_trips": true
+    },
+    "weekday_demand": {
+      "summary_rows": 7,
+      "sum_trip_count": 140642,
+      "expected_trip_count": 140642,
+      "matches_accepted_trips": true
+    },
+    "popular_routes": {
+      "summary_rows": 7815,
+      "sum_trip_count": 140642,
+      "expected_trip_count": 140642,
+      "matches_accepted_trips": true
+    },
+    "borough_metrics": {
+      "summary_rows": 8,
+      "sum_trip_count": 140642,
+      "expected_trip_count": 140642,
+      "matches_accepted_trips": true
+    },
+    "payment_type_summary": {
+      "summary_rows": 4,
+      "sum_trip_count": 140642,
+      "expected_trip_count": 140642,
+      "matches_accepted_trips": true
+    }
+  },
+  "all_checks_passed": true
+}

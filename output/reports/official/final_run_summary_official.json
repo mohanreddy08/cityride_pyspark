@@ -1,0 +1,1005 @@
+{
+  "run_timestamp_utc": "2026-12-30T16:47:55.840335+00:00",
+  "duration_seconds": 175.81,
+  "source_mode": "official",
+  "is_official_data": true,
+  "year_month": "2025-01",
+  "report_label": "Official NYC TLC Yellow Taxi \u2014 2025-01 \u2014 filtered/sampled (tpep_pickup_datetime month == '2025-01'; sample(withReplacement=False, fraction=0.05, seed=42))",
+  "input_filtering_and_sampling": {
+    "filtering_or_sampling_applied": true,
+    "pre_filter_row_count": 3475226,
+    "post_filter_row_count": 173505,
+    "filter_year_month": "2025-01",
+    "sample_fraction": 0.05,
+    "sample_seed": 42,
+    "max_input_rows": null,
+    "rules_applied": [
+      "tpep_pickup_datetime month == '2025-01'",
+      "sample(withReplacement=False, fraction=0.05, seed=42)"
+    ]
+  },
+  "environment": {
+    "os": "Windows-11-10.0.26300-SP0",
+    "python_version": "3.13.12",
+    "python_executable": "D:\\cityride_pyspark\\.venv\\Scripts\\python.exe",
+    "java_on_path": "java version \"21.0.11\" 2026-04-21 LTS",
+    "java_home": "C:\\Program Files\\Java\\jdk-17.0.19",
+    "java_home_version": "java version \"17.0.19\" 2026-04-21 LTS",
+    "spark_home": "(unset)",
+    "hadoop_home": "(unset)",
+    "pyspark_python": "(unset)",
+    "pyspark_version": "4.3.0",
+    "py4j_version": "0.10.9.9",
+    "warnings": [
+      "Python 3.13 detected (proposed baseline is Python 3.12).",
+      "JAVA_HOME points to JDK 17 (C:\\Program Files\\Java\\jdk-17.0.19), while `java` on PATH resolves to JDK 21."
+    ]
+  },
+  "input_paths": {
+    "trip_path": "data/raw/yellow_tripdata_2025-01.parquet",
+    "trip_format": "parquet",
+    "zone_lookup_path": "data/raw/taxi_zone_lookup.csv",
+    "zone_lookup_format": "csv"
+  },
+  "reconciliation_definitions": {
+    "input_rows": "Total rows read from raw trip source file.",
+    "duplicate_rows_removed": "Exact full-row duplicates beyond first occurrence.",
+    "deduplicated_rows": "input_rows - duplicate_rows_removed.",
+    "rejected_rows": "Distinct deduplicated rows failing >= 1 validation rule.",
+    "accepted_rows": "deduplicated_rows - rejected_rows (passed all rules).",
+    "multi_reason_rows": "Rejected rows triggering >= 2 rules (counted once in rejected_rows)."
+  },
+  "reconciliation": {
+    "input_rows": 173505,
+    "duplicate_rows_removed": 0,
+    "deduplicated_rows": 173505,
+    "rejected_rows": 32863,
+    "accepted_rows": 140642,
+    "multi_reason_rows": 6636,
+    "checks_passed": true
+  },
+  "rejection_reason_counts": {
+    "invalid_passenger_count": 28200,
+    "invalid_fare_amount": 7216,
+    "invalid_trip_distance": 4483,
+    "dropoff_not_after_pickup": 90
+  },
+  "enrichment_row_count_check": {
+    "input_rows": 140642,
+    "enriched_rows": 140642,
+    "difference": 0,
+    "checks_passed": true
+  },
+  "unmatched_pickup": {
+    "unmatched_rows": 0,
+    "distinct_unmatched_ids": 0,
+    "top_unmatched_ids": {}
+  },
+  "unmatched_dropoff": {
+    "unmatched_rows": 0,
+    "distinct_unmatched_ids": 0,
+    "top_unmatched_ids": {}
+  },
+  "dataframe_analytics_checks_passed": true,
+  "omitted_borough_metrics": [],
+  "sql_vs_dataframe_checks": {
+    "sql_top_pickup_zones": {
+      "query_name": "sql_top_pickup_zones",
+      "columns_match": true,
+      "sql_columns": [
+        "pickup_borough",
+        "pickup_zone",
+        "trip_count"
+      ],
+      "api_columns": [
+        "pickup_borough",
+        "pickup_zone",
+        "trip_count"
+      ],
+      "sql_row_count": 231,
+      "api_row_count": 231,
+      "sql_minus_api_rows": 0,
+      "api_minus_sql_rows": 0,
+      "values_match_exactly": true
+    },
+    "sql_hourly_demand": {
+      "query_name": "sql_hourly_demand",
+      "columns_match": true,
+      "sql_columns": [
+        "pickup_hour",
+        "trip_count"
+      ],
+      "api_columns": [
+        "pickup_hour",
+        "trip_count"
+      ],
+      "sql_row_count": 24,
+      "api_row_count": 24,
+      "sql_minus_api_rows": 0,
+      "api_minus_sql_rows": 0,
+      "values_match_exactly": true
+    },
+    "sql_popular_routes": {
+      "query_name": "sql_popular_routes",
+      "columns_match": true,
+      "sql_columns": [
+        "pickup_borough",
+        "pickup_zone",
+        "dropoff_borough",
+        "dropoff_zone",
+        "trip_count"
+      ],
+      "api_columns": [
+        "pickup_borough",
+        "pickup_zone",
+        "dropoff_borough",
+        "dropoff_zone",
+        "trip_count"
+      ],
+      "sql_row_count": 7815,
+      "api_row_count": 7815,
+      "sql_minus_api_rows": 0,
+      "api_minus_sql_rows": 0,
+      "values_match_exactly": true
+    },
+    "sql_payment_type_summary": {
+      "query_name": "sql_payment_type_summary",
+      "columns_match": true,
+      "sql_columns": [
+        "payment_type",
+        "trip_count",
+        "trip_percentage"
+      ],
+      "api_columns": [
+        "payment_type",
+        "trip_count",
+        "trip_percentage"
+      ],
+      "sql_row_count": 4,
+      "api_row_count": 4,
+      "sql_minus_api_rows": 0,
+      "api_minus_sql_rows": 0,
+      "values_match_exactly": true
+    }
+  },
+  "sql_all_comparisons_matched": true,
+  "window_all_boroughs_restart_at_one": true,
+  "csv_vs_parquet_sample_comparison": {
+    "sample_rows": 500,
+    "csv_path": "output/csv/official/cleaned_trips_sample.csv",
+    "csv_writer": "python_csv_streaming_fallback",
+    "csv_bytes": 67335,
+    "parquet_writer": "pyarrow_streaming_fallback",
+    "parquet_bytes": 25829,
+    "csv_to_parquet_size_ratio": 2.61,
+    "note": "Measured on the exact same bounded sample. Relative CSV vs. Parquet size depends strongly on compression codec, row count (Parquet stores schema/footer metadata overhead on tiny samples), column data types, and string repetition."
+  },
+  "parquet_readback_verification": [
+    {
+      "label": "cleaned_trips",
+      "path": "data/processed/official/cleaned_trips",
+      "row_count": 140642,
+      "column_count": 24,
+      "schema_fields": [
+        {
+          "name": "VendorID",
+          "data_type": "int"
+        },
+        {
+          "name": "tpep_pickup_datetime",
+          "data_type": "timestamp_ntz"
+        },
+        {
+          "name": "tpep_dropoff_datetime",
+          "data_type": "timestamp_ntz"
+        },
+        {
+          "name": "passenger_count",
+          "data_type": "int"
+        },
+        {
+          "name": "trip_distance",
+          "data_type": "double"
+        },
+        {
+          "name": "RatecodeID",
+          "data_type": "bigint"
+        },
+        {
+          "name": "store_and_fwd_flag",
+          "data_type": "string"
+        },
+        {
+          "name": "PULocationID",
+          "data_type": "int"
+        },
+        {
+          "name": "DOLocationID",
+          "data_type": "int"
+        },
+        {
+          "name": "payment_type",
+          "data_type": "bigint"
+        },
+        {
+          "name": "fare_amount",
+          "data_type": "double"
+        },
+        {
+          "name": "extra",
+          "data_type": "double"
+        },
+        {
+          "name": "mta_tax",
+          "data_type": "double"
+        },
+        {
+          "name": "tip_amount",
+          "data_type": "double"
+        },
+        {
+          "name": "tolls_amount",
+          "data_type": "double"
+        },
+        {
+          "name": "improvement_surcharge",
+          "data_type": "double"
+        },
+        {
+          "name": "total_amount",
+          "data_type": "double"
+        },
+        {
+          "name": "congestion_surcharge",
+          "data_type": "double"
+        },
+        {
+          "name": "Airport_fee",
+          "data_type": "double"
+        },
+        {
+          "name": "cbd_congestion_fee",
+          "data_type": "double"
+        },
+        {
+          "name": "pickup_date",
+          "data_type": "date"
+        },
+        {
+          "name": "pickup_hour",
+          "data_type": "int"
+        },
+        {
+          "name": "pickup_day_of_week",
+          "data_type": "string"
+        },
+        {
+          "name": "trip_duration_minutes",
+          "data_type": "double"
+        }
+      ]
+    },
+    {
+      "label": "enriched_trips",
+      "path": "data/processed/official/enriched_trips",
+      "row_count": 140642,
+      "column_count": 30,
+      "schema_fields": [
+        {
+          "name": "VendorID",
+          "data_type": "int"
+        },
+        {
+          "name": "tpep_pickup_datetime",
+          "data_type": "timestamp_ntz"
+        },
+        {
+          "name": "tpep_dropoff_datetime",
+          "data_type": "timestamp_ntz"
+        },
+        {
+          "name": "passenger_count",
+          "data_type": "int"
+        },
+        {
+          "name": "trip_distance",
+          "data_type": "double"
+        },
+        {
+          "name": "RatecodeID",
+          "data_type": "bigint"
+        },
+        {
+          "name": "store_and_fwd_flag",
+          "data_type": "string"
+        },
+        {
+          "name": "PULocationID",
+          "data_type": "int"
+        },
+        {
+          "name": "DOLocationID",
+          "data_type": "int"
+        },
+        {
+          "name": "payment_type",
+          "data_type": "bigint"
+        },
+        {
+          "name": "fare_amount",
+          "data_type": "double"
+        },
+        {
+          "name": "extra",
+          "data_type": "double"
+        },
+        {
+          "name": "mta_tax",
+          "data_type": "double"
+        },
+        {
+          "name": "tip_amount",
+          "data_type": "double"
+        },
+        {
+          "name": "tolls_amount",
+          "data_type": "double"
+        },
+        {
+          "name": "improvement_surcharge",
+          "data_type": "double"
+        },
+        {
+          "name": "total_amount",
+          "data_type": "double"
+        },
+        {
+          "name": "congestion_surcharge",
+          "data_type": "double"
+        },
+        {
+          "name": "Airport_fee",
+          "data_type": "double"
+        },
+        {
+          "name": "cbd_congestion_fee",
+          "data_type": "double"
+        },
+        {
+          "name": "pickup_date",
+          "data_type": "date"
+        },
+        {
+          "name": "pickup_hour",
+          "data_type": "int"
+        },
+        {
+          "name": "pickup_day_of_week",
+          "data_type": "string"
+        },
+        {
+          "name": "trip_duration_minutes",
+          "data_type": "double"
+        },
+        {
+          "name": "pickup_borough",
+          "data_type": "string"
+        },
+        {
+          "name": "pickup_zone",
+          "data_type": "string"
+        },
+        {
+          "name": "pickup_service_zone",
+          "data_type": "string"
+        },
+        {
+          "name": "dropoff_borough",
+          "data_type": "string"
+        },
+        {
+          "name": "dropoff_zone",
+          "data_type": "string"
+        },
+        {
+          "name": "dropoff_service_zone",
+          "data_type": "string"
+        }
+      ]
+    },
+    {
+      "label": "borough_metrics",
+      "path": "data/curated/official/borough_metrics",
+      "row_count": 8,
+      "column_count": 5,
+      "schema_fields": [
+        {
+          "name": "pickup_borough",
+          "data_type": "string"
+        },
+        {
+          "name": "trip_count",
+          "data_type": "bigint"
+        },
+        {
+          "name": "avg_trip_distance",
+          "data_type": "double"
+        },
+        {
+          "name": "avg_trip_duration_minutes",
+          "data_type": "double"
+        },
+        {
+          "name": "avg_total_amount",
+          "data_type": "double"
+        }
+      ]
+    },
+    {
+      "label": "zone_rankings",
+      "path": "data/curated/official/zone_rankings",
+      "row_count": 231,
+      "column_count": 6,
+      "schema_fields": [
+        {
+          "name": "pickup_borough",
+          "data_type": "string"
+        },
+        {
+          "name": "pickup_zone",
+          "data_type": "string"
+        },
+        {
+          "name": "trip_count",
+          "data_type": "bigint"
+        },
+        {
+          "name": "rank",
+          "data_type": "int"
+        },
+        {
+          "name": "dense_rank",
+          "data_type": "int"
+        },
+        {
+          "name": "row_number",
+          "data_type": "int"
+        }
+      ]
+    }
+  ],
+  "computed_metrics": {
+    "top_pickup_zones_top5": [
+      {
+        "pickup_borough": "Manhattan",
+        "pickup_zone": "Upper East Side South",
+        "trip_count": 7375
+      },
+      {
+        "pickup_borough": "Manhattan",
+        "pickup_zone": "Midtown Center",
+        "trip_count": 7321
+      },
+      {
+        "pickup_borough": "Queens",
+        "pickup_zone": "JFK Airport",
+        "trip_count": 6757
+      },
+      {
+        "pickup_borough": "Manhattan",
+        "pickup_zone": "Upper East Side North",
+        "trip_count": 6689
+      },
+      {
+        "pickup_borough": "Manhattan",
+        "pickup_zone": "Penn Station/Madison Sq West",
+        "trip_count": 5434
+      }
+    ],
+    "hourly_demand_all_24": [
+      {
+        "pickup_hour": 0,
+        "trip_count": 3291
+      },
+      {
+        "pickup_hour": 1,
+        "trip_count": 2124
+      },
+      {
+        "pickup_hour": 2,
+        "trip_count": 1541
+      },
+      {
+        "pickup_hour": 3,
+        "trip_count": 946
+      },
+      {
+        "pickup_hour": 4,
+        "trip_count": 631
+      },
+      {
+        "pickup_hour": 5,
+        "trip_count": 768
+      },
+      {
+        "pickup_hour": 6,
+        "trip_count": 1835
+      },
+      {
+        "pickup_hour": 7,
+        "trip_count": 3819
+      },
+      {
+        "pickup_hour": 8,
+        "trip_count": 5318
+      },
+      {
+        "pickup_hour": 9,
+        "trip_count": 6001
+      },
+      {
+        "pickup_hour": 10,
+        "trip_count": 6689
+      },
+      {
+        "pickup_hour": 11,
+        "trip_count": 7376
+      },
+      {
+        "pickup_hour": 12,
+        "trip_count": 7733
+      },
+      {
+        "pickup_hour": 13,
+        "trip_count": 8335
+      },
+      {
+        "pickup_hour": 14,
+        "trip_count": 8828
+      },
+      {
+        "pickup_hour": 15,
+        "trip_count": 9292
+      },
+      {
+        "pickup_hour": 16,
+        "trip_count": 9454
+      },
+      {
+        "pickup_hour": 17,
+        "trip_count": 10346
+      },
+      {
+        "pickup_hour": 18,
+        "trip_count": 10346
+      },
+      {
+        "pickup_hour": 19,
+        "trip_count": 8763
+      },
+      {
+        "pickup_hour": 20,
+        "trip_count": 7813
+      },
+      {
+        "pickup_hour": 21,
+        "trip_count": 8076
+      },
+      {
+        "pickup_hour": 22,
+        "trip_count": 6686
+      },
+      {
+        "pickup_hour": 23,
+        "trip_count": 4631
+      }
+    ],
+    "weekday_demand_all_7": [
+      {
+        "pickup_day_of_week": "Thursday",
+        "trip_count": 25235
+      },
+      {
+        "pickup_day_of_week": "Friday",
+        "trip_count": 23791
+      },
+      {
+        "pickup_day_of_week": "Wednesday",
+        "trip_count": 23403
+      },
+      {
+        "pickup_day_of_week": "Saturday",
+        "trip_count": 19218
+      },
+      {
+        "pickup_day_of_week": "Tuesday",
+        "trip_count": 18525
+      },
+      {
+        "pickup_day_of_week": "Sunday",
+        "trip_count": 15395
+      },
+      {
+        "pickup_day_of_week": "Monday",
+        "trip_count": 15075
+      }
+    ],
+    "popular_routes_top5": [
+      {
+        "pickup_borough": "Manhattan",
+        "pickup_zone": "Upper East Side South",
+        "dropoff_borough": "Manhattan",
+        "dropoff_zone": "Upper East Side North",
+        "trip_count": 1177
+      },
+      {
+        "pickup_borough": "Manhattan",
+        "pickup_zone": "Upper East Side North",
+        "dropoff_borough": "Manhattan",
+        "dropoff_zone": "Upper East Side South",
+        "trip_count": 963
+      },
+      {
+        "pickup_borough": "Manhattan",
+        "pickup_zone": "Upper East Side North",
+        "dropoff_borough": "Manhattan",
+        "dropoff_zone": "Upper East Side North",
+        "trip_count": 811
+      },
+      {
+        "pickup_borough": "Manhattan",
+        "pickup_zone": "Upper East Side South",
+        "dropoff_borough": "Manhattan",
+        "dropoff_zone": "Upper East Side South",
+        "trip_count": 735
+      },
+      {
+        "pickup_borough": "Manhattan",
+        "pickup_zone": "Midtown Center",
+        "dropoff_borough": "Manhattan",
+        "dropoff_zone": "Upper East Side South",
+        "trip_count": 507
+      }
+    ],
+    "borough_metrics_all": [
+      {
+        "pickup_borough": "Manhattan",
+        "trip_count": 126423,
+        "avg_trip_distance": 2.21,
+        "avg_trip_duration_minutes": 13.07,
+        "avg_total_amount": 22.84
+      },
+      {
+        "pickup_borough": "Queens",
+        "trip_count": 12275,
+        "avg_trip_distance": 12.74,
+        "avg_trip_duration_minutes": 33.92,
+        "avg_total_amount": 73.39
+      },
+      {
+        "pickup_borough": "Brooklyn",
+        "trip_count": 1213,
+        "avg_trip_distance": 15.0,
+        "avg_trip_duration_minutes": 35.26,
+        "avg_total_amount": 31.66
+      },
+      {
+        "pickup_borough": "Unknown",
+        "trip_count": 388,
+        "avg_trip_distance": 2.99,
+        "avg_trip_duration_minutes": 13.86,
+        "avg_total_amount": 26.29
+      },
+      {
+        "pickup_borough": "Bronx",
+        "trip_count": 304,
+        "avg_trip_distance": 9.27,
+        "avg_trip_duration_minutes": 45.38,
+        "avg_total_amount": 39.17
+      },
+      {
+        "pickup_borough": "N/A",
+        "trip_count": 30,
+        "avg_trip_distance": 17.5,
+        "avg_trip_duration_minutes": 28.05,
+        "avg_total_amount": 90.91
+      },
+      {
+        "pickup_borough": "EWR",
+        "trip_count": 5,
+        "avg_trip_distance": 1.24,
+        "avg_trip_duration_minutes": 3.81,
+        "avg_total_amount": 85.5
+      },
+      {
+        "pickup_borough": "Staten Island",
+        "trip_count": 4,
+        "avg_trip_distance": 11.96,
+        "avg_trip_duration_minutes": 21.61,
+        "avg_total_amount": 43.02
+      }
+    ],
+    "payment_type_summary_all": [
+      {
+        "payment_type": 1,
+        "payment_type_label": "Credit card",
+        "trip_count": 119718,
+        "trip_percentage": 85.12
+      },
+      {
+        "payment_type": 2,
+        "payment_type_label": "Cash",
+        "trip_count": 18474,
+        "trip_percentage": 13.14
+      },
+      {
+        "payment_type": 4,
+        "payment_type_label": "Dispute",
+        "trip_count": 1846,
+        "trip_percentage": 1.31
+      },
+      {
+        "payment_type": 3,
+        "payment_type_label": "No charge",
+        "trip_count": 604,
+        "trip_percentage": 0.43
+      }
+    ],
+    "top_zone_per_borough": [
+      {
+        "pickup_borough": "Bronx",
+        "pickup_zone": "Co-Op City",
+        "trip_count": 20,
+        "rank": 1,
+        "dense_rank": 1,
+        "row_number": 1
+      },
+      {
+        "pickup_borough": "Brooklyn",
+        "pickup_zone": "Fort Greene",
+        "trip_count": 69,
+        "rank": 1,
+        "dense_rank": 1,
+        "row_number": 1
+      },
+      {
+        "pickup_borough": "EWR",
+        "pickup_zone": "Newark Airport",
+        "trip_count": 5,
+        "rank": 1,
+        "dense_rank": 1,
+        "row_number": 1
+      },
+      {
+        "pickup_borough": "Manhattan",
+        "pickup_zone": "Upper East Side South",
+        "trip_count": 7375,
+        "rank": 1,
+        "dense_rank": 1,
+        "row_number": 1
+      },
+      {
+        "pickup_borough": "N/A",
+        "pickup_zone": "Outside of NYC",
+        "trip_count": 30,
+        "rank": 1,
+        "dense_rank": 1,
+        "row_number": 1
+      },
+      {
+        "pickup_borough": "Queens",
+        "pickup_zone": "JFK Airport",
+        "trip_count": 6757,
+        "rank": 1,
+        "dense_rank": 1,
+        "row_number": 1
+      },
+      {
+        "pickup_borough": "Staten Island",
+        "pickup_zone": "Arrochar/Fort Wadsworth",
+        "trip_count": 3,
+        "rank": 1,
+        "dense_rank": 1,
+        "row_number": 1
+      },
+      {
+        "pickup_borough": "Unknown",
+        "pickup_zone": "N/A",
+        "trip_count": 388,
+        "rank": 1,
+        "dense_rank": 1,
+        "row_number": 1
+      }
+    ]
+  },
+  "output_locations": {
+    "processed": {
+      "cleaned_trips": "data/processed/official/cleaned_trips",
+      "enriched_trips": "data/processed/official/enriched_trips",
+      "quarantine": "data/processed/official/quarantine",
+      "duplicates": "data/processed/official/duplicates"
+    },
+    "curated": {
+      "pickup_zone_demand": "data/curated/official/pickup_zone_demand",
+      "hourly_demand": "data/curated/official/hourly_demand",
+      "weekday_demand": "data/curated/official/weekday_demand",
+      "popular_routes": "data/curated/official/popular_routes",
+      "borough_metrics": "data/curated/official/borough_metrics",
+      "payment_type_summary": "data/curated/official/payment_type_summary",
+      "zone_rankings": "data/curated/official/zone_rankings"
+    },
+    "sql_results": "data/curated/official/sql_results",
+    "csv": "output/csv/official",
+    "json": "output/json/official",
+    "reports": "output/reports/official"
+  },
+  "output_validation": {
+    "directories": {
+      "data/processed/official/cleaned_trips": {
+        "exists": true,
+        "parquet_file_count": 1,
+        "valid": true
+      },
+      "data/processed/official/enriched_trips": {
+        "exists": true,
+        "parquet_file_count": 1,
+        "valid": true
+      },
+      "data/processed/official/quarantine": {
+        "exists": true,
+        "parquet_file_count": 1,
+        "valid": true
+      },
+      "data/processed/official/duplicates": {
+        "exists": true,
+        "parquet_file_count": 1,
+        "valid": true
+      },
+      "data/curated/official/pickup_zone_demand": {
+        "exists": true,
+        "parquet_file_count": 1,
+        "valid": true
+      },
+      "data/curated/official/hourly_demand": {
+        "exists": true,
+        "parquet_file_count": 1,
+        "valid": true
+      },
+      "data/curated/official/weekday_demand": {
+        "exists": true,
+        "parquet_file_count": 1,
+        "valid": true
+      },
+      "data/curated/official/popular_routes": {
+        "exists": true,
+        "parquet_file_count": 1,
+        "valid": true
+      },
+      "data/curated/official/borough_metrics": {
+        "exists": true,
+        "parquet_file_count": 1,
+        "valid": true
+      },
+      "data/curated/official/payment_type_summary": {
+        "exists": true,
+        "parquet_file_count": 1,
+        "valid": true
+      },
+      "data/curated/official/zone_rankings": {
+        "exists": true,
+        "parquet_file_count": 1,
+        "valid": true
+      },
+      "data/curated/official/sql_results": {
+        "exists": true,
+        "parquet_file_count": 4,
+        "valid": true
+      }
+    },
+    "files": {
+      "output/csv/official/cleaned_trips_sample.csv": {
+        "exists": true,
+        "bytes": 67335,
+        "valid": true
+      },
+      "output/csv/official/borough_metrics.csv": {
+        "exists": true,
+        "bytes": 327,
+        "valid": true
+      },
+      "output/json/official/borough_metrics.json": {
+        "exists": true,
+        "bytes": 1386,
+        "valid": true
+      },
+      "output/json/official/zone_rankings_top3.json": {
+        "exists": true,
+        "bytes": 2856,
+        "valid": true
+      }
+    },
+    "all_outputs_valid": true
+  },
+  "data_lake_inventory": {
+    "data/raw": {
+      "exists": true,
+      "file_count": 5,
+      "total_bytes": 61459534
+    },
+    "data/processed/cleaned_trips": {
+      "exists": true,
+      "file_count": 1,
+      "total_bytes": 4471070
+    },
+    "data/processed/duplicates": {
+      "exists": true,
+      "file_count": 1,
+      "total_bytes": 2232
+    },
+    "data/processed/quarantine": {
+      "exists": true,
+      "file_count": 1,
+      "total_bytes": 1065345
+    },
+    "data/processed/enriched_trips": {
+      "exists": true,
+      "file_count": 1,
+      "total_bytes": 5009402
+    },
+    "data/curated/pickup_zone_demand": {
+      "exists": true,
+      "file_count": 1,
+      "total_bytes": 4953
+    },
+    "data/curated/hourly_demand": {
+      "exists": true,
+      "file_count": 1,
+      "total_bytes": 1017
+    },
+    "data/curated/weekday_demand": {
+      "exists": true,
+      "file_count": 1,
+      "total_bytes": 914
+    },
+    "data/curated/popular_routes": {
+      "exists": true,
+      "file_count": 1,
+      "total_bytes": 30395
+    },
+    "data/curated/borough_metrics": {
+      "exists": true,
+      "file_count": 1,
+      "total_bytes": 2065
+    },
+    "data/curated/payment_type_summary": {
+      "exists": true,
+      "file_count": 1,
+      "total_bytes": 1536
+    },
+    "data/curated/zone_rankings": {
+      "exists": true,
+      "file_count": 1,
+      "total_bytes": 7079
+    },
+    "data/curated/sql_results": {
+      "exists": true,
+      "file_count": 4,
+      "total_bytes": 37580
+    },
+    "output/csv": {
+      "exists": true,
+      "file_count": 2,
+      "total_bytes": 67662
+    },
+    "output/json": {
+      "exists": true,
+      "file_count": 2,
+      "total_bytes": 4242
+    },
+    "output/reports": {
+      "exists": true,
+      "file_count": 8,
+      "total_bytes": 72134
+    }
+  }
+}

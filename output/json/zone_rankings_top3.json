@@ -1,0 +1,122 @@
+[
+  {
+    "pickup_borough": "Bronx",
+    "pickup_zone": "Synthetic Bronx Zone 01",
+    "trip_count": 320,
+    "rank": 1,
+    "dense_rank": 1,
+    "row_number": 1
+  },
+  {
+    "pickup_borough": "Bronx",
+    "pickup_zone": "Synthetic Bronx Zone 02",
+    "trip_count": 210,
+    "rank": 2,
+    "dense_rank": 2,
+    "row_number": 2
+  },
+  {
+    "pickup_borough": "Bronx",
+    "pickup_zone": "Synthetic Bronx Zone 03",
+    "trip_count": 144,
+    "rank": 3,
+    "dense_rank": 3,
+    "row_number": 3
+  },
+  {
+    "pickup_borough": "Brooklyn",
+    "pickup_zone": "Synthetic Brooklyn Zone 01",
+    "trip_count": 789,
+    "rank": 1,
+    "dense_rank": 1,
+    "row_number": 1
+  },
+  {
+    "pickup_borough": "Brooklyn",
+    "pickup_zone": "Synthetic Brooklyn Zone 02",
+    "trip_count": 548,
+    "rank": 2,
+    "dense_rank": 2,
+    "row_number": 2
+  },
+  {
+    "pickup_borough": "Brooklyn",
+    "pickup_zone": "Synthetic Brooklyn Zone 03",
+    "trip_count": 380,
+    "rank": 3,
+    "dense_rank": 3,
+    "row_number": 3
+  },
+  {
+    "pickup_borough": "Manhattan",
+    "pickup_zone": "Synthetic Manhattan Zone 01",
+    "trip_count": 1308,
+    "rank": 1,
+    "dense_rank": 1,
+    "row_number": 1
+  },
+  {
+    "pickup_borough": "Manhattan",
+    "pickup_zone": "Synthetic Manhattan Zone 02",
+    "trip_count": 1003,
+    "rank": 2,
+    "dense_rank": 2,
+    "row_number": 2
+  },
+  {
+    "pickup_borough": "Manhattan",
+    "pickup_zone": "Synthetic Manhattan Zone 03",
+    "trip_count": 660,
+    "rank": 3,
+    "dense_rank": 3,
+    "row_number": 3
+  },
+  {
+    "pickup_borough": "Queens",
+    "pickup_zone": "Synthetic Queens Zone 01",
+    "trip_count": 640,
+    "rank": 1,
+    "dense_rank": 1,
+    "row_number": 1
+  },
+  {
+    "pickup_borough": "Queens",
+    "pickup_zone": "Synthetic Queens Zone 02",
+    "trip_count": 476,
+    "rank": 2,
+    "dense_rank": 2,
+    "row_number": 2
+  },
+  {
+    "pickup_borough": "Queens",
+    "pickup_zone": "Synthetic Queens Zone 03",
+    "trip_count": 321,
+    "rank": 3,
+    "dense_rank": 3,
+    "row_number": 3
+  },
+  {
+    "pickup_borough": "Staten Island",
+    "pickup_zone": "Synthetic Staten Island Zone 01",
+    "trip_count": 163,
+    "rank": 1,
+    "dense_rank": 1,
+    "row_number": 1
+  },
+  {
+    "pickup_borough": "Staten Island",
+    "pickup_zone": "Synthetic Staten Island Zone 02",
+    "trip_count": 95,
+    "rank": 2,
+    "dense_rank": 2,
+    "row_number": 2
+  },
+  {
+    "pickup_borough": "Staten Island",
+    "pickup_zone": "Synthetic Staten Island Zone 03",
+    "trip_count": 73,
+    "rank": 3,
+    "dense_rank": 3,
+    "row_number": 3
+  }
+]

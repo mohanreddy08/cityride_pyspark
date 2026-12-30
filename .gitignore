@@ -1,0 +1,58 @@
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+.mypy_cache/
+.ruff_cache/
+
+# Test caches and coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Local environment files
+.env
+.env.*
+*.local
+
+# Pipeline logs
+logs/*
+
+# Generated data lake layers and exported outputs
+# Uncomment below if you prefer not to track generated outputs in Git
+# (currently tracked so the full submission snapshot is available on GitHub).
+# data/processed/*
+# data/curated/*
+# output/csv/*
+# output/json/*
+# output/reports/*
+
+# Spark / Hive / Derby local runtime artifacts
+spark-warehouse/
+metastore_db/
+derby.log
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# --- Input datasets ---
+# The small included synthetic CSV files in data/raw/ are intentionally NOT
+# ignored by default so the project remains reproducible.
+#
+# Large official NYC TLC files should NOT be committed to a standard Git repo.
+# If you store official datasets locally under data/raw/ and use Git, either
+# track them with Git LFS or uncomment the rules below:
+# data/raw/yellow_tripdata_*.parquet
+# data/raw/yellow_tripdata_*.csv
+# data/raw/taxi_zone_lookup.csv

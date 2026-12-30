@@ -1,0 +1,106 @@
+{
+  "run_timestamp_utc": "2026-12-30T16:00:43.773602+00:00",
+  "source_mode": "synthetic_quality",
+  "enriched_trips_input": "data/processed/enriched_trips",
+  "output_paths": {
+    "sql_top_pickup_zones": "data/curated/sql_results/sql_top_pickup_zones",
+    "sql_hourly_demand": "data/curated/sql_results/sql_hourly_demand",
+    "sql_popular_routes": "data/curated/sql_results/sql_popular_routes",
+    "sql_payment_type_summary": "data/curated/sql_results/sql_payment_type_summary"
+  },
+  "parquet_writers_used": {
+    "sql_top_pickup_zones": "pyarrow_streaming_fallback",
+    "sql_hourly_demand": "pyarrow_streaming_fallback",
+    "sql_popular_routes": "pyarrow_streaming_fallback",
+    "sql_payment_type_summary": "pyarrow_streaming_fallback"
+  },
+  "temp_view_name": "cityride_trips",
+  "sql_file": "docs/spark_sql_queries.sql",
+  "query_names": [
+    "sql_top_pickup_zones",
+    "sql_hourly_demand",
+    "sql_popular_routes",
+    "sql_payment_type_summary"
+  ],
+  "comparisons": {
+    "sql_top_pickup_zones": {
+      "query_name": "sql_top_pickup_zones",
+      "columns_match": true,
+      "sql_columns": [
+        "pickup_borough",
+        "pickup_zone",
+        "trip_count"
+      ],
+      "api_columns": [
+        "pickup_borough",
+        "pickup_zone",
+        "trip_count"
+      ],
+      "sql_row_count": 30,
+      "api_row_count": 30,
+      "sql_minus_api_rows": 0,
+      "api_minus_sql_rows": 0,
+      "values_match_exactly": true
+    },
+    "sql_hourly_demand": {
+      "query_name": "sql_hourly_demand",
+      "columns_match": true,
+      "sql_columns": [
+        "pickup_hour",
+        "trip_count"
+      ],
+      "api_columns": [
+        "pickup_hour",
+        "trip_count"
+      ],
+      "sql_row_count": 24,
+      "api_row_count": 24,
+      "sql_minus_api_rows": 0,
+      "api_minus_sql_rows": 0,
+      "values_match_exactly": true
+    },
+    "sql_popular_routes": {
+      "query_name": "sql_popular_routes",
+      "columns_match": true,
+      "sql_columns": [
+        "pickup_borough",
+        "pickup_zone",
+        "dropoff_borough",
+        "dropoff_zone",
+        "trip_count"
+      ],
+      "api_columns": [
+        "pickup_borough",
+        "pickup_zone",
+        "dropoff_borough",
+        "dropoff_zone",
+        "trip_count"
+      ],
+      "sql_row_count": 788,
+      "api_row_count": 788,
+      "sql_minus_api_rows": 0,
+      "api_minus_sql_rows": 0,
+      "values_match_exactly": true
+    },
+    "sql_payment_type_summary": {
+      "query_name": "sql_payment_type_summary",
+      "columns_match": true,
+      "sql_columns": [
+        "payment_type",
+        "trip_count",
+        "trip_percentage"
+      ],
+      "api_columns": [
+        "payment_type",
+        "trip_count",
+        "trip_percentage"
+      ],
+      "sql_row_count": 6,
+      "api_row_count": 6,
+      "sql_minus_api_rows": 0,
+      "api_minus_sql_rows": 0,
+      "values_match_exactly": true
+    }
+  },
+  "all_comparisons_matched": true
+}

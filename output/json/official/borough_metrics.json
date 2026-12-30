@@ -1,0 +1,58 @@
+[
+  {
+    "pickup_borough": "Manhattan",
+    "trip_count": 126423,
+    "avg_trip_distance": 2.21,
+    "avg_trip_duration_minutes": 13.07,
+    "avg_total_amount": 22.84
+  },
+  {
+    "pickup_borough": "Queens",
+    "trip_count": 12275,
+    "avg_trip_distance": 12.74,
+    "avg_trip_duration_minutes": 33.92,
+    "avg_total_amount": 73.39
+  },
+  {
+    "pickup_borough": "Brooklyn",
+    "trip_count": 1213,
+    "avg_trip_distance": 15.0,
+    "avg_trip_duration_minutes": 35.26,
+    "avg_total_amount": 31.66
+  },
+  {
+    "pickup_borough": "Unknown",
+    "trip_count": 388,
+    "avg_trip_distance": 2.99,
+    "avg_trip_duration_minutes": 13.86,
+    "avg_total_amount": 26.29
+  },
+  {
+    "pickup_borough": "Bronx",
+    "trip_count": 304,
+    "avg_trip_distance": 9.27,
+    "avg_trip_duration_minutes": 45.38,
+    "avg_total_amount": 39.17
+  },
+  {
+    "pickup_borough": "N/A",
+    "trip_count": 30,
+    "avg_trip_distance": 17.5,
+    "avg_trip_duration_minutes": 28.05,
+    "avg_total_amount": 90.91
+  },
+  {
+    "pickup_borough": "EWR",
+    "trip_count": 5,
+    "avg_trip_distance": 1.24,
+    "avg_trip_duration_minutes": 3.81,
+    "avg_total_amount": 85.5
+  },
+  {
+    "pickup_borough": "Staten Island",
+    "trip_count": 4,
+    "avg_trip_distance": 11.96,
+    "avg_trip_duration_minutes": 21.61,
+    "avg_total_amount": 43.02
+  }
+]

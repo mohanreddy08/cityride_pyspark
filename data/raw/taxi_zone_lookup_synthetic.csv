@@ -1,0 +1,31 @@
+LocationID,Borough,Zone,service_zone
+1,Manhattan,Synthetic Manhattan Zone 01,Yellow Zone
+2,Manhattan,Synthetic Manhattan Zone 02,Yellow Zone
+3,Manhattan,Synthetic Manhattan Zone 03,Yellow Zone
+4,Manhattan,Synthetic Manhattan Zone 04,Yellow Zone
+5,Manhattan,Synthetic Manhattan Zone 05,Yellow Zone
+6,Manhattan,Synthetic Manhattan Zone 06,Yellow Zone
+7,Brooklyn,Synthetic Brooklyn Zone 01,Yellow Zone
+8,Brooklyn,Synthetic Brooklyn Zone 02,Yellow Zone
+9,Brooklyn,Synthetic Brooklyn Zone 03,Yellow Zone
+10,Brooklyn,Synthetic Brooklyn Zone 04,Yellow Zone
+11,Brooklyn,Synthetic Brooklyn Zone 05,Yellow Zone
+12,Brooklyn,Synthetic Brooklyn Zone 06,Yellow Zone
+13,Queens,Synthetic Queens Zone 01,Yellow Zone
+14,Queens,Synthetic Queens Zone 02,Yellow Zone
+15,Queens,Synthetic Queens Zone 03,Yellow Zone
+16,Queens,Synthetic Queens Zone 04,Yellow Zone
+17,Queens,Synthetic Queens Zone 05,Yellow Zone
+18,Queens,Synthetic Queens Zone 06,Yellow Zone
+19,Bronx,Synthetic Bronx Zone 01,Boro Zone
+20,Bronx,Synthetic Bronx Zone 02,Boro Zone
+21,Bronx,Synthetic Bronx Zone 03,Boro Zone
+22,Bronx,Synthetic Bronx Zone 04,Boro Zone
+23,Bronx,Synthetic Bronx Zone 05,Boro Zone
+24,Bronx,Synthetic Bronx Zone 06,Boro Zone
+25,Staten Island,Synthetic Staten Island Zone 01,Boro Zone
+26,Staten Island,Synthetic Staten Island Zone 02,Boro Zone
+27,Staten Island,Synthetic Staten Island Zone 03,Boro Zone
+28,Staten Island,Synthetic Staten Island Zone 04,Boro Zone
+29,Staten Island,Synthetic Staten Island Zone 05,Boro Zone
+30,Staten Island,Synthetic Staten Island Zone 06,Boro Zone

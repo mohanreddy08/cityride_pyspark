@@ -1,0 +1,87 @@
+{
+  "run_timestamp_utc": "2026-12-30T16:00:43.773602+00:00",
+  "source_mode": "synthetic_quality",
+  "demand_input": "data/curated/pickup_zone_demand",
+  "zone_rankings_output": "data/curated/zone_rankings",
+  "parquet_writer_used": "pyarrow_streaming_fallback",
+  "tie_handling_demo": [
+    {
+      "pickup_borough": "ExampleBorough",
+      "pickup_zone": "Zone Alpha",
+      "trip_count": 100,
+      "rank": 1,
+      "dense_rank": 1,
+      "row_number": 1
+    },
+    {
+      "pickup_borough": "ExampleBorough",
+      "pickup_zone": "Zone Beta",
+      "trip_count": 100,
+      "rank": 1,
+      "dense_rank": 1,
+      "row_number": 2
+    },
+    {
+      "pickup_borough": "ExampleBorough",
+      "pickup_zone": "Zone Gamma",
+      "trip_count": 80,
+      "rank": 3,
+      "dense_rank": 2,
+      "row_number": 3
+    },
+    {
+      "pickup_borough": "ExampleBorough",
+      "pickup_zone": "Zone Delta",
+      "trip_count": 50,
+      "rank": 4,
+      "dense_rank": 3,
+      "row_number": 4
+    }
+  ],
+  "total_zone_rows": 30,
+  "total_trip_count": 10000,
+  "borough_count": 5,
+  "borough_restart_checks": {
+    "Bronx": {
+      "zone_count": 6,
+      "min_rank": 1,
+      "min_dense_rank": 1,
+      "min_row_number": 1,
+      "max_row_number": 6,
+      "restarts_at_one": true
+    },
+    "Brooklyn": {
+      "zone_count": 6,
+      "min_rank": 1,
+      "min_dense_rank": 1,
+      "min_row_number": 1,
+      "max_row_number": 6,
+      "restarts_at_one": true
+    },
+    "Manhattan": {
+      "zone_count": 6,
+      "min_rank": 1,
+      "min_dense_rank": 1,
+      "min_row_number": 1,
+      "max_row_number": 6,
+      "restarts_at_one": true
+    },
+    "Queens": {
+      "zone_count": 6,
+      "min_rank": 1,
+      "min_dense_rank": 1,
+      "min_row_number": 1,
+      "max_row_number": 6,
+      "restarts_at_one": true
+    },
+    "Staten Island": {
+      "zone_count": 6,
+      "min_rank": 1,
+      "min_dense_rank": 1,
+      "min_row_number": 1,
+      "max_row_number": 6,
+      "restarts_at_one": true
+    }
+  },
+  "all_boroughs_restart_at_one": true
+}

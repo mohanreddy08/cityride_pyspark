@@ -1,0 +1,58 @@
+{
+  "run_timestamp_utc": "2026-12-30T16:47:55.840335+00:00",
+  "source_mode": "official",
+  "input_path": "data/raw/yellow_tripdata_2025-01.parquet",
+  "input_format": "parquet",
+  "output_paths": {
+    "cleaned_trips": "data/processed/official/cleaned_trips",
+    "quarantine": "data/processed/official/quarantine",
+    "duplicates": "data/processed/official/duplicates"
+  },
+  "parquet_writer_used": {
+    "cleaned_trips": "pyarrow_streaming_fallback",
+    "quarantine": "pyarrow_streaming_fallback",
+    "duplicates": "pyarrow_streaming_fallback"
+  },
+  "quality_issue_injections_reference": {
+    "status": "file_not_present",
+    "path": "docs/quality_issue_injections.csv",
+    "rows": [],
+    "note": "docs/quality_issue_injections.csv is not present in the workspace; comparison skipped without fabricating expected counts."
+  },
+  "reconciliation": {
+    "input_rows": 173505,
+    "duplicate_rows_removed": 0,
+    "deduplicated_rows": 173505,
+    "rejected_rows": 32863,
+    "accepted_rows": 140642,
+    "multi_reason_rows": 6636,
+    "checks_passed": true
+  },
+  "rejection_reason_counts": {
+    "invalid_passenger_count": 28200,
+    "invalid_fare_amount": 7216,
+    "invalid_trip_distance": 4483,
+    "dropoff_not_after_pickup": 90
+  },
+  "sum_of_reason_counts": 39989,
+  "optional_columns_present": {
+    "passenger_count": true,
+    "RatecodeID": true,
+    "store_and_fwd_flag": true,
+    "congestion_surcharge": true,
+    "Airport_fee": true,
+    "airport_fee": false,
+    "cbd_congestion_fee": true
+  },
+  "deduplication_strategy": "Exact full-row deduplication across all ingested source columns using row_number() over Window.partitionBy(*source_columns). First occurrence is retained for validation; excess duplicates are written to data/processed/duplicates/. Required because TLC datasets do not include a universal unique trip primary key.",
+  "validation_rules": [
+    "tpep_pickup_datetime is present and parseable as a timestamp",
+    "tpep_dropoff_datetime is present and parseable as a timestamp",
+    "tpep_dropoff_datetime is strictly later than tpep_pickup_datetime",
+    "trip_distance is numeric and > 0",
+    "passenger_count is numeric integer within configured project rule [1, 6] (project validation rule, not a universal source guarantee)",
+    "fare_amount is numeric and >= 0",
+    "PULocationID is present and numeric integer",
+    "DOLocationID is present and numeric integer"
+  ]
+}

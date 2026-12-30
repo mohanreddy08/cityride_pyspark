@@ -1,0 +1,9 @@
+pickup_borough,trip_count,avg_trip_distance,avg_trip_duration_minutes,avg_total_amount
+Manhattan,126423,2.21,13.07,22.84
+Queens,12275,12.74,33.92,73.39
+Brooklyn,1213,15.0,35.26,31.66
+Unknown,388,2.99,13.86,26.29
+Bronx,304,9.27,45.38,39.17
+N/A,30,17.5,28.05,90.91
+EWR,5,1.24,3.81,85.5
+Staten Island,4,11.96,21.61,43.02

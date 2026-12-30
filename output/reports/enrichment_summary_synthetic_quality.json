@@ -1,0 +1,39 @@
+{
+  "run_timestamp_utc": "2026-12-30T16:00:43.773602+00:00",
+  "source_mode": "synthetic_quality",
+  "cleaned_trips_input": "data/processed/cleaned_trips",
+  "zone_lookup_input": "data/raw/taxi_zone_lookup_synthetic.csv",
+  "enriched_trips_output": "data/processed/enriched_trips",
+  "parquet_writer_used": "pyarrow_streaming_fallback",
+  "lookup_validation": {
+    "lookup_rows": 30,
+    "distinct_location_ids": 30,
+    "null_location_ids": 0,
+    "is_unique": true,
+    "service_zone_present": true
+  },
+  "row_count_check": {
+    "input_rows": 10000,
+    "enriched_rows": 10000,
+    "difference": 0,
+    "checks_passed": true
+  },
+  "unmatched_pickup": {
+    "unmatched_rows": 0,
+    "distinct_unmatched_ids": 0,
+    "top_unmatched_ids": {}
+  },
+  "unmatched_dropoff": {
+    "unmatched_rows": 0,
+    "distinct_unmatched_ids": 0,
+    "top_unmatched_ids": {}
+  },
+  "added_columns": [
+    "pickup_borough",
+    "pickup_zone",
+    "pickup_service_zone",
+    "dropoff_borough",
+    "dropoff_zone",
+    "dropoff_service_zone"
+  ]
+}
